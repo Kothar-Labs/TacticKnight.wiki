@@ -33,3 +33,5 @@ Coward is applied to players who escape from the battlefield. When a player with
 ## Jump  
 * Skill: Jump  
 Jumping consumes 1 phase and **always** nullifies damage of the first incoming projectile. That is, jumping over a single-projectile ranged attack, no matter how powerful or how many phases it requires, will make it completely miss, rendering Cosmic Core and Dragon's Bite much less effective. However, Jumping has no effect against melee attacks.
+## Trivia
+Avoid, Block, Clash, Dodge and Escape begins with, correspondingly the first 5 letters, which is not a coincidence. This is formerly a joke by the developers that the five basic defensive techniques corresponds to 5 choices in multiple choice questions, as if evading attacks is like taking an exam, and wrong answers result in deduction of health/points.
