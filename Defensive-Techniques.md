@@ -3,7 +3,7 @@ Defensive Techniques are used mainly as a means to defend oneself in battles, mo
 Defensive Techniques in TK are generally based on those in real-life martial art and/or popular action RPG games, as described below.  
 Defensive Techniques can be used in any game-mode, by any character wielding any weapon or no weapon. While some of them requires phases, others may be used indefinitely as a way to survive on low health.  
 ## Avoid  
-* Skill: Avoid
+* Skill: Avoid  
 Avoiding/Evasion is considered the mostly commonly used means of defense and can be performed on any phase. On use, the user consumes no phase, and may only take damage from half of the incoming projectiles or half of the melee strikes (rounded down), unless specially mentioned. That is, if no special property is applied, avoiding a single projectile will make it completely miss, while avoiding a cluster of projectile significantly reduces the total damage inflicted. (e.g. Avoiding an Arrow 'o' Might will make it completely miss and avoiding an Arrow Cluster will only take 2 damage)  
 ## Block  
 * Skill: Block
