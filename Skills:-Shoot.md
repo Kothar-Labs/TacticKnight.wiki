@@ -1,0 +1,1 @@
+Shooting is the common attack of a 
